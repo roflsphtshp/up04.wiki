@@ -19,6 +19,7 @@ basicConstraints = CA:FALSE
 keyUsage = nonRepudiation, digitalSignature, keyEncipherment
 subjectAltName = DNS:www.up.local
 ```
+```
 openssl genpkey -algorithm RSA -out up-local.key
 ```
 ```
