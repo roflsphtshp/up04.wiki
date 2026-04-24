@@ -34,5 +34,5 @@ openssl req -new -key up-local.key -config up-local.cnf -reqexts req_ext -out up
 openssl x509 -req -days 365 -CA rootCA.crt -CAkey rootCA.key -extfile up-local.cnf -extensions req_ext -in up-local.csr -out up-local.crt
 ```
 ```
-echo "user" > scp up-local.crt user@web-l:/home/user/ && echo "user" > scp up-local.key user@web-l:/home/user/ && echo "user" > scp rootCA.crt user@web-l:/home/user/
+echo "user" | scp up-local.crt user@web-l:/home/user/ && echo "user" | scp up-local.key user@web-l:/home/user/ && echo "user" | scp rootCA.crt user@web-l:/home/user/
 ```
