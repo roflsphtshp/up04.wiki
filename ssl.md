@@ -29,6 +29,7 @@ openssl genpkey -algorithm RSA -out up-local.key
 openssl req -new -key up-local.key -config up-local.cnf -reqexts req_ext -out up-local.csr
 
 ```
+![alt](https://raw.githubusercontent.com/roflsphtshp/up04/refs/heads/main/Screenshot%202026-04-24%20181311.png)
 ```
 openssl x509 -req -days 365 -CA rootCA.crt -CAkey rootCA.key -extfile up-local.cnf -extensions req_ext -in up-local.csr -out up-local.crt
 ```
