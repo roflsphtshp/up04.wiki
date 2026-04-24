@@ -1,4 +1,7 @@
 ```
+vi up-local.cnf
+```
+```
 [ req ]
 default_bits = 2048
 distinguished_name = req_distinguished_name
